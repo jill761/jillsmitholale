@@ -1,6 +1,6 @@
 import { EmailTemplate } from "@/components/email-template";
 import { NextRequest, NextResponse } from "next/server";
-import { Resend } from "resend";
+
 
 export async function POST(req: NextRequest) {
   let body;
@@ -72,31 +72,42 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) {
-    return NextResponse.json(
-      { error: "Missing Resend API Key" },
-      { status: 500 }
-    );
-  }
+
 
   try {
-    const resend = new Resend(apiKey);
+    const response = await fetch(
+      "https://formspree.io/f/meoezple",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          projectType,
+          timeline,
+        }),
+      }
+    );
 
-    const { data, error } = await resend.emails.send({
-      from: "From Portfolio <contact@itsniloy.me>",
-      to: ["contact.niloybhowmick@gmail.com"],
-      subject: `New Message from Portfolio - ${projectType || "General Inquiry"}`,
-      react: EmailTemplate({ name, email, message, projectType, timeline }),
-    });
-
-    if (error) {
-      return NextResponse.json({ error }, { status: 500 });
+    if (!response.ok) {
+      return NextResponse.json(
+        { error: "Failed to send message" },
+        { status: 500 }
+      );
     }
 
-    return NextResponse.json({ success: true, data });
+    return NextResponse.json({
+      success: true,
+    });
   } catch (error) {
-    const errorMessage = error instanceof Error ? error.message : "Failed to send email";
+    const errorMessage =
+      error instanceof Error
+        ? error.message
+        : "Failed to send message";
+
     return NextResponse.json(
       { error: errorMessage },
       { status: 500 }

@@ -131,24 +131,20 @@ export default function ProjectDetails({ project }: ProjectDetailsProps) {
                                 <h3 className="text-lg font-semibold mb-3 text-white">
                                     Project Details
                                 </h3>
-                                <div className="space-y-2 text-sm">
-                                    <div className="flex items-center text-gray-400">
-                                        <Calendar className="mr-2" size={14} />
-                                        <span>
-                                            Published:{" "}
-                                            {new Date(project.publish_date).toLocaleDateString(
-                                                "en-US",
-                                                {
-                                                    year: "numeric",
-                                                    month: "short",
-                                                    day: "numeric",
-                                                }
-                                            )}
-                                        </span>
-                                    </div>
-                                    <div className="flex items-center text-gray-400">
-                                        <User className="mr-2" size={14} />
-                                        <span>Client: {project.client_name}</span>
+                                <div className="mb-8">
+                                    <h3 className="text-lg font-semibold mb-3 text-white">
+                                        Categories
+                                    </h3>
+                                    <div className="flex flex-wrap gap-2">
+                                        {project.category.map((category) => (
+                                            <Badge
+                                                key={category}
+                                                variant="outline"
+                                                className="border-gray-600 text-gray-300"
+                                            >
+                                                {category}
+                                            </Badge>
+                                        ))}
                                     </div>
                                 </div>
                             </div>
@@ -173,22 +169,7 @@ export default function ProjectDetails({ project }: ProjectDetailsProps) {
                             )}
                         </div>
 
-                        <div className="mb-8">
-                            <h3 className="text-lg font-semibold mb-3 text-white">
-                                Categories
-                            </h3>
-                            <div className="flex flex-wrap gap-2">
-                                {project.category.map((category) => (
-                                    <Badge
-                                        key={category}
-                                        variant="outline"
-                                        className="border-gray-600 text-gray-300"
-                                    >
-                                        {category}
-                                    </Badge>
-                                ))}
-                            </div>
-                        </div>
+
 
                         <div className="flex flex-col sm:flex-row gap-4">
                             <Button asChild className="bg-red-600 hover:bg-red-700">

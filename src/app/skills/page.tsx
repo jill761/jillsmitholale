@@ -263,7 +263,7 @@ export default function SkillsPage() {
 
         {/* CTA Section */}
         <CTASection
-          title="Ready to Work Together?"
+          title="Ready to Work Together with me?"
           description="Let's discuss your video editing needs and create something amazing together. I'm here to help bring your vision to life with professional quality and creative flair."
           buttonText="Start Your Project"
           href="/contact"

@@ -1,6 +1,6 @@
 export const categories = [
   "All",
-  "Talking Head",
+  "Podcast",
   "Shorts",
   "Promo",
   "Documentary",

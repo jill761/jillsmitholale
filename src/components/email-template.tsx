@@ -83,7 +83,7 @@ export const EmailTemplate = ({
             system.
           </Text>
           <Text style={footerLink}>
-            <a href="https://www.itsniloy.me" style={footerLinkStyle}>
+            <a href="#" style={footerLinkStyle}>
               Visit Your Portfolio
             </a>
           </Text>
@@ -96,7 +96,7 @@ export const EmailTemplate = ({
 // Styles
 const body = {
   backgroundColor: "#f7f9fc",
-  fontFamily: "'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+  fontFamily: "'Segoe UI', Roboto, Arial, sans-serif",
   padding: "20px 0",
   lineHeight: "1.6",
   color: "#333",

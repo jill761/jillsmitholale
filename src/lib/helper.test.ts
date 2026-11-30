@@ -12,7 +12,7 @@ describe("getYouTubeEmbedUrl", () => {
     expect(
       getYouTubeEmbedUrl("https://www.youtube.com/watch?v=dQw4w9WgXcQ")
     ).toBe("https://www.youtube.com/embed/dQw4w9WgXcQ");
-    
+
     expect(
       getYouTubeEmbedUrl("https://youtube.com/watch?v=dQw4w9WgXcQ&t=10s")
     ).toBe("https://www.youtube.com/embed/dQw4w9WgXcQ");

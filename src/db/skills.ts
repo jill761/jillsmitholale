@@ -12,8 +12,8 @@ import {
 
 export const videoEditingSkills = [
   {
-    name: "DaVinci Resolve",
-    image_link: "/tools/DaVinci_Resolve_Studio.png",
+    name: "Canva",
+    image_link: "/tools/Canva.png",
     icon: Film,
     description:
       "Professional color grading, editing, and audio post-production",
@@ -25,6 +25,14 @@ export const videoEditingSkills = [
     icon: Scissors,
     description:
       "Advanced video editing, multicam sync, and workflow optimization",
+    color: "text-purple-400",
+  },
+  {
+    name: "Adobe PhotoShop",
+    image_link: "/tools/Adobe_Premiere_Pro_CC.png",
+    icon: Scissors,
+    description:
+      "Advanced photo editing, multicam sync, and workflow optimization",
     color: "text-purple-400",
   },
   {
