@@ -1,4 +1,4 @@
-# Niloy Bhowmick
+# Jillsmith Olale
 
 <div align="center">
 
@@ -12,7 +12,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
-[**🌐 Live Website**](https://www.itsniloy.me)
+[**🌐 Live Website**](https://www.abc.com)
 
 </div>
 
@@ -36,8 +36,8 @@ This project implements a unique **"Midnight Liquid Glass"** aesthetic, focusing
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/maruf-pfc/niloy-bhowmick.git
-    cd niloy-bhowmick
+    git clone https://github.com/abc/abc.git
+    cd jillsmith
     ```
 
 2.  **Install dependencies**
@@ -91,7 +91,7 @@ pnpm run test:watch
 3.  Add environment variables in Vercel dashboard:
     ```env
     RESEND_API_KEY=your_production_resend_key
-    NEXT_PUBLIC_SITE_URL=https://www.itsniloy.me
+    NEXT_PUBLIC_SITE_URL="https://www......."
     ```
 4.  Deploy automatically.
 
@@ -100,77 +100,8 @@ pnpm run test:watch
 -   **AWS Amplify**: Full-stack deployment with API integration.
 -   **GitHub Pages**: Static deployment (limited functionality).
 
-## 📂 Project Structure
 
-```plaintext
-📦niloy-bhowmick
- ┣ 📂public
- ┃ ┣ 📂companies
- ┃ ┣ 📂project-images
- ┃ ┣ 📂tools
- ┃ ┣ 📜demo.png
- ┃ ┣ 📜logo-transparent.png
- ┃ ┣ 📜logo-white.png
- ┃ ┣ 📜niloybhowmick.png
- ┃ ┗ 📜not-found.jpg
- ┣ 📂src
- ┃ ┣ 📂app
- ┃ ┃ ┣ 📂_services
- ┃ ┃ ┣ 📂about
- ┃ ┃ ┣ 📂api
- ┃ ┃ ┃ ┗ 📂send-email
- ┃ ┃ ┣ 📂contact
- ┃ ┃ ┣ 📂project
- ┃ ┃ ┣ 📂skills
- ┃ ┃ ┣ 📜favicon.ico
- ┃ ┃ ┣ 📜globals.css
- ┃ ┃ ┣ 📜layout.tsx
- ┃ ┃ ┣ 📜loading.tsx
- ┃ ┃ ┣ 📜not-found.tsx
- ┃ ┃ ┗ 📜page.tsx
- ┃ ┣ 📂components
- ┃ ┃ ┣ 📂animate-ui
- ┃ ┃ ┣ 📂ui
- ┃ ┃ ┣ 📜CTASection.tsx
- ┃ ┃ ┣ 📜email-template.tsx
- ┃ ┃ ┣ 📜footer.tsx
- ┃ ┃ ┣ 📜glassmorphism-card.tsx
- ┃ ┃ ┣ 📜intro-animation.tsx
- ┃ ┃ ┣ 📜jump-to-top.tsx
- ┃ ┃ ┣ 📜mouse-move-effect.tsx
- ┃ ┃ ┣ 📜navbar.tsx
- ┃ ┃ ┗ 📜theme-provider.tsx
- ┃ ┣ 📂db
- ┃ ┃ ┣ 📜categories.ts
- ┃ ┃ ┣ 📜clients.ts
- ┃ ┃ ┣ 📜data.ts
- ┃ ┃ ┗ 📜skills.ts
- ┃ ┣ 📂hooks
- ┃ ┃ ┗ 📜use-mobile.tsx
- ┃ ┣ 📂lib
- ┃ ┃ ┣ 📜helper.ts
- ┃ ┃ ┣ 📜helper.test.ts
- ┃ ┃ ┗ 📜utils.ts
- ┃ ┣ 📂styles
- ┃ ┗ 📂types
- ┃ ┃ ┣ 📜cta.ts
- ┃ ┃ ┗ 📜videos.ts
- ┣ 📜.dockerignore
- ┣ 📜.env
- ┣ 📜.gitignore
- ┣ 📜Dockerfile
- ┣ 📜LICENSE
- ┣ 📜README.md
- ┣ 📜components.json
- ┣ 📜eslint.config.mjs
- ┣ 📜next-env.d.ts
- ┣ 📜next.config.ts
- ┣ 📜package.json
- ┣ 📜pnpm-lock.yaml
- ┣ 📜postcss.config.mjs
- ┣ 📜tsconfig.json
- ┗ 📜vitest.config.ts
-```
+
 
 ### 📝 Adding New Video Projects
 
@@ -208,11 +139,3 @@ export const videoProjectsData = {
 -   **Testing**: Vitest (Unit testing)
 
 ---
-
-<div align="center">
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=maruf-pfc/niloy-bhowmick&type=Date)](https://star-history.com/#maruf-pfc/niloy-bhowmick&Date)
-
-</div>
