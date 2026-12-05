@@ -99,7 +99,7 @@ export default function ContactPage() {
                       href="mailto:contact.jillsmitholale@gmail.com"
                       className="text-white hover:text-blue-400 transition-colors"
                     >
-                      contact.jillsmitholale@gmail.com
+                    jillsmitholale@gmail.com
                     </a>
                   </div>
                 </div>
